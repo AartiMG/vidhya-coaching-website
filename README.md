@@ -26,7 +26,7 @@ A modern and responsive website demo created for a NEET and JEE coaching institu
 
 ## Live Demo
 
-Add your Netlify website link here.
+https://vidhyacoaching.netlify.app/
 
 ## Note
 
